@@ -13,26 +13,21 @@ const menuCategories = [
   { id: "drinks", label: "Bebidas" },
 ];
 
+// Mock data with provided images
 const menuItems = {
   starters: [
-    { name: "Texas Cheese Fries", description: "Papas fritas cubiertas con queso cheddar fundido, tocino crujiente y jalapeños.", price: "$12.99", tags: ["spicy"] },
-    { name: "Nachos Clásicos", description: "Totopos frescos, frijoles refritos, queso, pico de gallo y guacamole.", price: "$14.50", tags: ["vegetarian"] },
-    { name: "Alitas Buffalo", description: "Nuestras famosas alitas bañadas en salsa picante original.", price: "$16.00", tags: ["spicy"] },
+    { name: "Texas Cheese Fries", description: "Papas fritas cubiertas con queso cheddar fundido, tocino crujiente y jalapeños.", price: "$12.99", tags: ["spicy"], image: "/attached_assets/Screenshot_20260101-012214_(1)_1767245344302.jpg" },
+    { name: "Nachos Clásicos", description: "Totopos frescos, frijoles refritos, queso, pico de gallo y guacamole.", price: "$14.50", tags: ["vegetarian"], image: "/attached_assets/Screenshot_20260101-012210_(1)_1767245344415.jpg" },
   ],
   mains: [
-    { name: "Baby Back Ribs", description: "Costillas tiernas cocinadas a fuego lento con nuestra salsa BBQ original.", price: "$24.99", tags: ["signature"] },
-    { name: "Oldtimer Burger", description: "La hamburguesa que lo empezó todo. Carne 100% res, mostaza, cebolla, lechuga y tomate.", price: "$15.99", tags: [] },
-    { name: "Fajitas Mix", description: "Pollo y carne asada servidos en sartén caliente con cebollas y pimientos.", price: "$22.50", tags: ["gluten-free"] },
-    { name: "Cajun Pasta", description: "Pasta penne en salsa Alfredo cajún con pechuga de pollo a la parrilla.", price: "$18.99", tags: ["spicy"] },
+    { name: "Baby Back Ribs", description: "Costillas tiernas cocinadas a fuego lento con nuestra salsa BBQ original.", price: "$24.99", tags: ["signature"], image: "/attached_assets/Screenshot_20260101-012153_(1)_1767245344617.jpg" },
+    { name: "Fajitas Mix", description: "Pollo y carne asada servidos en sartén caliente con cebollas y pimientos.", price: "$22.50", tags: ["gluten-free"], image: "/attached_assets/Screenshot_20260101-012158_(1)_1767245344105.jpg" },
   ],
   desserts: [
-    { name: "Molten Chocolate Cake", description: "Pastel de chocolate relleno de fudge caliente, servido con helado de vainilla.", price: "$10.99", tags: ["signature", "vegetarian"] },
-    { name: "Cheesecake", description: "Estilo New York servido con salsa de fresa.", price: "$9.50", tags: ["vegetarian"] },
+    { name: "Molten Chocolate Cake", description: "Pastel de chocolate relleno de fudge caliente, servido con helado de vainilla.", price: "$10.99", tags: ["signature", "vegetarian"], image: "/attached_assets/Screenshot_20260101-012230_(1)_1767245344234.jpg" },
   ],
   drinks: [
-    { name: "Presidente Margarita", description: "Tequila añejo, brandy y triple sec, agitado a mano 25 veces.", price: "$11.00", tags: ["signature"] },
-    { name: "Cerveza Artesanal", description: "Selección de cervezas locales e importadas de barril.", price: "$7.00", tags: [] },
-    { name: "Iced Tea", description: "Té helado recién hecho, dulce o sin azúcar.", price: "$3.50", tags: [] },
+    { name: "Presidente Margarita", description: "Tequila añejo, brandy y triple sec, agitado a mano 25 veces.", price: "$11.00", tags: ["signature"], image: "/attached_assets/Screenshot_20260101-012213_(1)_1767245344333.jpg" },
   ]
 };
 
@@ -88,8 +83,17 @@ export function Menu() {
               >
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   {menuItems[activeTab as keyof typeof menuItems].map((item, index) => (
-                    <Card key={index} className="border-none shadow-sm hover:shadow-md transition-shadow bg-white overflow-hidden group">
-                      <CardContent className="p-6">
+                    <Card key={index} className="border-none shadow-sm hover:shadow-md transition-shadow bg-white overflow-hidden group flex flex-col sm:flex-row">
+                      {item.image && (
+                        <div className="w-full sm:w-1/3 h-40 sm:h-auto overflow-hidden">
+                          <img 
+                            src={item.image} 
+                            alt={item.name} 
+                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                          />
+                        </div>
+                      )}
+                      <CardContent className="p-6 flex-1">
                         <div className="flex justify-between items-start mb-2">
                           <h3 className="font-serif text-xl font-bold text-foreground group-hover:text-primary transition-colors">
                             {item.name}

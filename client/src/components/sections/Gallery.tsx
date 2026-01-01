@@ -4,20 +4,30 @@ import { Dialog, DialogContent, DialogTrigger } from "@/components/ui/dialog";
 import { ZoomIn } from "lucide-react";
 
 // Imports
-import img1 from "@assets/stock_images/delicious_tex_mex_fo_3d5f7075.jpg";
-import img2 from "@assets/stock_images/chili's_signature_bu_d2c5583c.jpg";
-import img3 from "@assets/stock_images/sizzling_fajitas_ski_d745b593.jpg";
-import img4 from "@assets/stock_images/molten_chocolate_cak_48718504.jpg";
-import img5 from "@assets/stock_images/refreshing_margarita_8bff08b4.jpg";
-import img6 from "@assets/stock_images/happy_friends_eating_57a58fb9.jpg";
+import img1 from "@assets/Screenshot_20260101-012142_(1)_1767245344380.jpg";
+import img2 from "@assets/Screenshot_20260101-012145_(1)_1767245344444.jpg";
+import img3 from "@assets/Screenshot_20260101-012147_(1)_1767245344477.jpg";
+import img4 from "@assets/Screenshot_20260101-012148_(1)_1767245344511.jpg";
+import img5 from "@assets/Screenshot_20260101-012149_(1)_1767245344543.jpg";
+import img6 from "@assets/Screenshot_20260101-012151_(1)_1767245344578.jpg";
+import img7 from "@assets/Screenshot_20260101-012155_(1)_1767245343895.jpg";
+import img8 from "@assets/Screenshot_20260101-012201_(1)_1767245344133.jpg";
+import img9 from "@assets/Screenshot_20260101-012200_(1)_1767245344165.jpg";
+import img10 from "@assets/Screenshot_20260101-012202_(1)_1767245344199.jpg";
+import img11 from "@assets/Screenshot_20260101-012216_(1)_1767245344268.jpg";
 
 const galleryImages = [
-  { src: img3, alt: "Fajitas", span: "md:col-span-2 md:row-span-2" },
-  { src: img5, alt: "Margaritas", span: "md:col-span-1 md:row-span-1" },
-  { src: img2, alt: "Burger", span: "md:col-span-1 md:row-span-1" },
-  { src: img6, alt: "Amigos", span: "md:col-span-1 md:row-span-2" },
-  { src: img4, alt: "Postre", span: "md:col-span-1 md:row-span-1" },
-  { src: img1, alt: "Mesa", span: "md:col-span-2 md:row-span-1" },
+  { src: img1, alt: "Fachada Chili's", span: "md:col-span-2 md:row-span-2" },
+  { src: img2, alt: "Bandeja Mixta", span: "md:col-span-1 md:row-span-1" },
+  { src: img3, alt: "Burger con Papas", span: "md:col-span-1 md:row-span-1" },
+  { src: img4, alt: "Double Burger", span: "md:col-span-1 md:row-span-2" },
+  { src: img5, alt: "Fajitas Mixtas", span: "md:col-span-1 md:row-span-1" },
+  { src: img6, alt: "Slidder Burgers", span: "md:col-span-2 md:row-span-1" },
+  { src: img7, alt: "Corte de Carne", span: "md:col-span-1 md:row-span-1" },
+  { src: img8, alt: "Chicken Fingers", span: "md:col-span-1 md:row-span-1" },
+  { src: img9, alt: "Steak con Camarones", span: "md:col-span-1 md:row-span-1" },
+  { src: img10, alt: "Ensalada", span: "md:col-span-1 md:row-span-1" },
+  { src: img11, alt: "Chicken Crispers", span: "md:col-span-1 md:row-span-1" },
 ];
 
 export function Gallery() {
