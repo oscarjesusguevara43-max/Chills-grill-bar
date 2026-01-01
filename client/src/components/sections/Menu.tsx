@@ -81,11 +81,11 @@ export function Menu() {
                 exit={{ opacity: 0, y: -20 }}
                 transition={{ duration: 0.3 }}
               >
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div className="grid grid-cols-1 gap-6">
                   {menuItems[activeTab as keyof typeof menuItems].map((item, index) => (
-                    <Card key={index} className="border-none shadow-sm hover:shadow-md transition-shadow bg-white overflow-hidden group flex flex-col sm:flex-row">
+                    <Card key={index} className="border-none shadow-sm hover:shadow-md transition-shadow bg-white overflow-hidden group flex flex-col md:flex-row">
                       {item.image && (
-                        <div className="w-full sm:w-1/3 h-40 sm:h-auto overflow-hidden">
+                        <div className="w-full md:w-48 h-48 md:h-auto overflow-hidden shrink-0">
                           <img 
                             src={item.image} 
                             alt={item.name} 

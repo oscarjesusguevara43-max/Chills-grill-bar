@@ -34,13 +34,16 @@ export function About() {
 
             <div className="space-y-4 text-muted-foreground text-lg leading-relaxed">
               <p>
-                Desde nuestros inicios, Chili's Grill & Bar ha sido sinónimo de sabor audaz y hospitalidad cálida. 
-                Ubicados en el corazón de Hobbs, NM, hemos creado un espacio donde la comunidad se reúne para 
-                celebrar con buena comida y bebidas excepcionales.
+                Desde nuestros inicios, Chili’s Grill & Bar ha sido mucho más que un restaurante: somos el sabor que une a la comunidad.
+                Ubicados en el corazón vibrante de Hobbs, NM, nos hemos convertido en el lugar donde las risas fluyen, los brindis se multiplican y cada plato cuenta una historia.
               </p>
               <p>
-                Nuestra filosofía es simple: utilizar solo los ingredientes más frescos, preparar cada plato con 
-                pasión y servirlo con una sonrisa. Creemos que la comida no solo alimenta el cuerpo, sino también el alma.
+                Nuestra filosofía es sencilla, pero poderosa:
+                Seleccionamos solo los ingredientes más frescos, cocinamos con pasión y servimos con una sonrisa que nace del alma. Porque creemos que la buena comida no solo alimenta el cuerpo… también reconforta el corazón.
+              </p>
+              <p>
+                Aquí, cada visita es una celebración.
+                Ya sea una cena familiar, una salida con amigos o ese momento especial que merece algo más, Chili’s es el escenario perfecto para crear recuerdos inolvidables.
               </p>
             </div>
 
