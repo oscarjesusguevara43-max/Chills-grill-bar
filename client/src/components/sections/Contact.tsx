@@ -77,7 +77,7 @@ export function Contact() {
               style={{ border: 0 }} 
               allowFullScreen={true} 
               loading="lazy"
-              className="absolute inset-0 grayscale hover:grayscale-0 transition-all duration-500"
+              className="absolute inset-0 transition-all duration-500"
             ></iframe>
           </div>
         </div>
