@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { ChevronDown, ArrowRight } from "lucide-react";
-import heroImage from "@assets/stock_images/chili's_signature_bu_d2c5583c.jpg";
+import heroImage from "@assets/Screenshot_20260101-010049_(1)_1767243740253.jpg";
 
 export function Hero() {
   const scrollToSection = (id: string) => {

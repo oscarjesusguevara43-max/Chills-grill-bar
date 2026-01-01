@@ -33,7 +33,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { motion } from "framer-motion";
 
-import bgImage from "@assets/stock_images/rustic_restaurant_in_b34d8802.jpg";
+import bgImage from "@assets/Screenshot_20260101-010049_(1)_1767243740253.jpg";
 
 const formSchema = z.object({
   name: z.string().min(2, { message: "Nombre requerido" }),
@@ -95,11 +95,11 @@ export function Reservations() {
               </h3>
               <ul className="space-y-2 text-sm text-white/90">
                 <li className="flex justify-between border-b border-white/10 pb-2">
-                  <span>Lunes - Jueves</span>
-                  <span>11:00 AM - 10:00 PM</span>
+                  <span>Lunes - Viernes</span>
+                  <span>7:00 AM - 7:00 PM</span>
                 </li>
                 <li className="flex justify-between border-b border-white/10 pb-2">
-                  <span>Viernes - Sábado</span>
+                  <span>Sábado</span>
                   <span>11:00 AM - 11:00 PM</span>
                 </li>
                 <li className="flex justify-between">

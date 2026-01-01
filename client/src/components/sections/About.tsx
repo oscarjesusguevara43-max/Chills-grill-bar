@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { Badge } from "@/components/ui/badge";
 import { Award, Users, Utensils } from "lucide-react";
-import chefImage from "@assets/stock_images/professional_chef_po_40e917b0.jpg";
+import chefImage from "@assets/Screenshot_20260101-005849_(1)_1767243572513.jpg";
 
 export function About() {
   const stats = [
@@ -79,7 +79,7 @@ export function About() {
               <div className="absolute bottom-6 left-6 right-6 bg-white/95 backdrop-blur-md p-6 rounded-xl shadow-lg border-l-4 border-primary">
                 <div className="flex justify-between items-end">
                   <div>
-                    <h3 className="font-serif text-xl font-bold text-foreground">Carlos Mendoza</h3>
+                    <h3 className="font-serif text-xl font-bold text-foreground">Alfredo Pireles</h3>
                     <p className="text-primary font-medium text-sm uppercase tracking-wider">Chef Ejecutivo</p>
                   </div>
                   <Badge variant="secondary" className="bg-secondary text-foreground font-bold">
